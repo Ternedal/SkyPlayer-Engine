@@ -11,6 +11,14 @@ The engine owns playback and XR mechanics. A client owns catalog and API integra
 - [Kaliv VR](https://github.com/Ternedal/ModelRig/tree/main/vr) consumes the package, pinned to a commit in `vr/Packages/manifest.json`.
 - The Skyplayer application remains the reference client for the original implementation until its adapter has been migrated. See [Documentation~/MIGRATION.md](Documentation~/MIGRATION.md).
 
+## Kaliv VR integration check
+
+At [the 31 December 2026 checkpoint](https://github.com/Ternedal/ModelRig/blob/d28ac93b66c051c6021c324c745e19fb139a95f4/vr/Packages/manifest.json),
+Kaliv VR selected [engine revision a6c0087](https://github.com/Ternedal/SkyPlayer-Engine/commit/a6c0087624fff26472a8804e7efd4e8e7347c3d7).
+Reproduce that combination using the client's package manifest. Record the client
+and engine revisions together when reporting [Quest playback results](https://github.com/Ternedal/ModelRig/issues/2404).
+The [Kaliv 2.0.23 release](https://github.com/Ternedal/ModelRig/releases/tag/v2.0.23) contains no public Quest APK.
+
 ## Requirements
 
 | | |
